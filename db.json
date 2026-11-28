@@ -1,0 +1,59 @@
+{
+  "posts": [
+    {
+      "title": "A house in ikeja",
+      "body": "i am here Artificial intelligence is rapidly changing the world as we know it. From self-driving cars to personalized medicine, AI is poised to revolutionize every industry. In this post, we'll explore the latest advancements in AI and discuss the potential implications for society. We'll also delve into the ethical considerations surrounding AI and how we can ensure that it's used for the good of humanity.",
+      "imageUrl": "https://images.unsplash.com/photo-1761133135231-2f2fe70907e7?ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&q=80&w=1171",
+      "author": "Jane Doe",
+      "date": "2025-10-25",
+      "id": "1"
+    },
+    {
+      "title": "President Tinubu is a great man i knows in the world now",
+      "body": "President Tinubu is a great man President Tinubu is a great man President Tinubu is a great manv President Tinubu is a great man President Tinubu is a great man",
+      "imageUrl": "https://images.unsplash.com/photo-1761165308103-c58782f27c59?ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&q=80&w=1887",
+      "author": "Olu",
+      "date": "2026-03-01",
+      "id": "1761385312738"
+    },
+    {
+      "id": "1762704644625",
+      "title": "president tinubu is here",
+      "body": "pnoncopn;",
+      "imageUrl": "",
+      "author": "popqwo",
+      "date": "2025-11-09"
+    },
+    {
+      "id": "1762704771067",
+      "title": "president tinubu is here",
+      "body": "pnoncopn;",
+      "imageUrl": "",
+      "author": "popqwo",
+      "date": "2025-11-09"
+    },
+    {
+      "title": "kola is here",
+      "body": "mnokneclk revvrervef",
+      "imageUrl": "efpompo",
+      "author": "ompom",
+      "date": "2026-07-29",
+      "id": "1772382141766"
+    },
+    {
+      "id": "1785417911335",
+      "title": "thiu",
+      "body": "emopmo",
+      "imageUrl": "ece",
+      "author": "ee",
+      "date": "2026-07-30"
+    }
+  ],
+  "users": [
+    {
+      "id": "1",
+      "username": "admin",
+      "password": "password123"
+    }
+  ]
+}
