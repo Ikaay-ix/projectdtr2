@@ -13,7 +13,9 @@ app.use(cors({
 }));
 app.use(express.json())
 const postRoutes = require('./routes/postRoute')
+const authRoutes = require('./routes/authroute')
 app.use('/', postRoutes)
+app.use('/auth', authRoutes)
 
 app.listen(port, () => {
     console.log(`Server is running on ${port}`)
